@@ -1,0 +1,23 @@
+POST http://localhost:3333/videos
+Content-Type: application/json
+
+{
+    "title": "video 2",
+    "description": "second video",
+    "duration": "2000"
+}
+
+###
+
+GET http://localhost:3333/videos
+
+###
+
+PUT http://localhost:3333/videos/c7965d58-e2e4-4ef5-8635-7908b1081786
+Content-Type: application/json
+
+{
+    "title": "video  05",
+    "description": "second video",
+    "duration": "2000"
+}
